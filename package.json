@@ -1,0 +1,12 @@
+{
+  "name": "gas-optimization-engine",
+  "version": "1.0.0",
+  "description": "Gas Optimization Engine",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
